@@ -7,3 +7,8 @@
 - Maybe have u, w quiver plot overplayed on theta warm bubbles for visualization
 - ...
 
+#Helpful Git Commands
+
+- Did you end up with an error on trying to pull in remote changes? (e.g., receive an error like `fatal: Need to specify how to reconcile divergent branches`?)
+    - Try a force reset of your current branch based on another: `git reset --hard upstream/main`
+
